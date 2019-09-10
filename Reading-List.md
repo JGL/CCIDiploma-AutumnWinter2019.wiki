@@ -19,7 +19,7 @@ Essential Reading:
 Further Reading:
 * [Lechner, P. (2014) Multimedia Programming Using Max/MSP and TouchDesigner. Packt Publishing Ltd. Perevalov, D](https://www.amazon.co.uk/gp/product/1849699712/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1849699712&linkId=ab10b3edf1eaf9957028e58f81d55de7). 
 * [Tatarnikov, I. (Sodazot) (2015) openFrameworks Essentials. Packt Publishing Ltd](https://www.amazon.co.uk/gp/product/1784396141/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=1784396141&linkId=871eecb9131e8ec4095ead3074aa8285).
-*[Shiffman, D. (2012) The Nature of Code. D. Shiffman](https://www.amazon.co.uk/gp/product/0985930802/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=0985930802&linkId=b9dfaa76c6f8036a81f1ee3c586cfc6c) - this book is available as a free pdf, see link at start of page.
+* [Shiffman, D. (2012) The Nature of Code. D. Shiffman](https://www.amazon.co.uk/gp/product/0985930802/ref=as_li_qf_asin_il_tl?ie=UTF8&tag=joelgethinlew-21&creative=6738&linkCode=as2&creativeASIN=0985930802&linkId=b9dfaa76c6f8036a81f1ee3c586cfc6c) - this book is available as a free pdf, see link at start of page.
 
 ***
 

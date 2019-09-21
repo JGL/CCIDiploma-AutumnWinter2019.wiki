@@ -1,0 +1,1 @@
+1. Work on the exercises from Code as Creative Medium - Simulation and Text and Language with [rita.js](https://rednoise.org/rita/).

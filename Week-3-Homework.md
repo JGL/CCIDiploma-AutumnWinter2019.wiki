@@ -1,0 +1,1 @@
+1. Work on the exercises from Code as Creative Medium - Curves, Graphic Elements

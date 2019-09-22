@@ -1,4 +1,4 @@
-1. Create a GitHub login for yourself.
+1. [Create a GitHub login](https://github.com/join) for yourself, to a non-college email (sign [up for GMail](https://www.google.com/intl/en-GB/gmail/about/) if you don't have one)
 1. Then, add yourself to the [People page](https://github.com/JGL/CCIDiploma-AutumnWinter2019/wiki/People) of this wiki
 1. Request [office hours](https://github.com/JGL/CCIDiploma-AutumnWinter2019/wiki/Office-Hours) if you'd like them. First edit first served!
 1. Create an [openFrameworks forum](https://forum.openframeworks.cc/) login.

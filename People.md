@@ -56,3 +56,9 @@ Jessie Zhang
 * Dislikes: reality TV
 * Favourite colour: black (or green if black doesn’t count)
 * Favourite writer: Richard Thaler, Nikesh Shukla, Jean Tirole (…)
+
+Stacy Griffiths aka Gruff
+* Likes: craft, brutalism & materials, specifically concrete 
+* Dislikes: bellybuttons & for profits 
+* Favourite colour: lilac or yellow
+* Favourite writer: I’m new to reading so I’m yet to have one! 

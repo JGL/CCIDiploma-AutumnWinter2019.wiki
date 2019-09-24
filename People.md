@@ -17,4 +17,4 @@ Lexy Garcés Beavis
 * Likes: Citrus Plants, Cats, and Chilli 
 * Dislikes: Sleeping
 * Favourite color: Green
-* Favourite writer: Steven Pinker, Esther Hicks
+* Favourite writer: Steven Pinker, Yuval N Harari

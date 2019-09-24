@@ -38,9 +38,9 @@ Eunah Lee
 * Favourite colour: changes every time but green for now
 * Favourite writer: don’t really read…
 
-Beatrice Taylor Searle aka Bea aka Bats
-*Likes: artichokes and metaphors 
-*Dislikes: the word interesting
-*Favourite colour: blue or red could never make my mind up
-*Favourite writer: Milan Kundera or Vilem Flusser
-*Favourite director: Yorgos Lanthimos
+Beatrice A. Taylor Searle aka Bea aka Bats
+* Likes: artichokes and metaphors 
+* Dislikes: the word interesting
+* Favourite colour: blue or red could never make my mind up
+* Favourite writer: Milan Kundera or Vilem Flusser
+* Favourite director: Yorgos Lanthimos

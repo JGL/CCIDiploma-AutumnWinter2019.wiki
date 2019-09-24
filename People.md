@@ -13,7 +13,7 @@ Lexy Garcés Beavis
 * Favourite writer: Jane Austen, William Shakespeare 
 * Favourite Animator: Marc Davis 
 
-[Laiqa Mohid] aka lai
+Laiqa Mohid aka lai
 * Likes: Citrus Plants, Cats, and Chilli 
 * Dislikes: Sleeping
 * Favourite color: Green

@@ -31,3 +31,9 @@ Thomas James Anthony Bugg aka Buggy aka Gins
 * Dislikes: A lack of spatial awareness 
 * Favourite color: Blue
 * Favourite writer: Martin Amis
+
+Eunah Lee
+* Likes: food, good music
+* Dislikes: crowded places
+* Favourite colour: changes every time but green for now
+* Favourite writer: don’t really read…

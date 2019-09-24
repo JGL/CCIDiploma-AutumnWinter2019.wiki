@@ -1,4 +1,4 @@
-Please submit your requests for office hours here. Until your requests are merged, they are not official!
+Please submit your requests for office hours here. Be nice! Don't delete others names!
 
 If I don't have anything booked in, feel free to come find me or ping me on the Slack.
 

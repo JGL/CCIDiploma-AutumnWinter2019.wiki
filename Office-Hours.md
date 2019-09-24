@@ -17,7 +17,7 @@ Monday 30th September 2019: No office hours.
 Tuesday 1st October 2019: 
 
 1. 14:30-15:00 - available
-1. 15:00-15:30 - available
+1. 15:00-15:30 - Laiqa 
 1. 15:30-16:00 - available
 1. 16:00-16:30 - available
 1. 16:30-17:00 - available

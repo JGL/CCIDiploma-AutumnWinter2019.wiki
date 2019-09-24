@@ -12,3 +12,9 @@ Lexy Garcés Beavis
 * Favourite Colour: Grey, Silver (if you count them as colours) 
 * Favourite writer: Jane Austen, William Shakespeare 
 * Favourite Animator: Marc Davis 
+
+[Laiqa Mohid] aka lai
+* Likes: Citrus Plants, Cats, and Chilli 
+* Dislikes: Pure fiction, Sleeping
+* Favourite color: Green
+* Favourite writer: Steven Pinker, Esther Hicks

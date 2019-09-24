@@ -62,3 +62,9 @@ Stacy Griffiths aka Gruff
 * Dislikes: bellybuttons & for profits 
 * Favourite colour: lilac or yellow
 * Favourite writer: I’m new to reading so I’m yet to have one! 
+
+cat aka kitten
+*likes : tuneful vibrations, mindfulness, philosophy, witchcraft
+*dislikes : bad intentions and raw tomatoes
+*favourite colour: sunshine yellow
+*favourite writer: neil gaiman

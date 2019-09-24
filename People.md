@@ -69,3 +69,9 @@ cat aka kitten
 * favourite colour: sunshine yellow
 * favourite writer: neil gaiman
 instagram= @feline.inc
+
+Dejana aka dej 
+* Likes: cats, meditation, Nikola Tesla
+* Dislikes: raw tomatoes, rush hour
+* Favourite Colour: Green atm
+* Favourite book: the Celestine prophecy

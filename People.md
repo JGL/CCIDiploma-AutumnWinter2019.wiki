@@ -47,6 +47,6 @@ Beatrice A. Taylor Searle aka Bea aka Bats
 
 Harriet Bull
 * Likes: Plants, clothes, tea
-* Dislikes: Rain, bananas
+* Dislikes: Rain, bananas, bugs/slugs/anything like that
 * Favourite colour: Usually green but orange or lilac atm
 * Favourite writer: Don't really have one but currently reading Hello World

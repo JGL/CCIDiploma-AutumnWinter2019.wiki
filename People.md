@@ -50,3 +50,9 @@ Harriet Bull
 * Dislikes: Rain, bananas, bugs/slugs/anything like that
 * Favourite colour: Usually green but orange or lilac atm
 * Favourite writer: Don't really have one but currently reading Hello World
+
+Jessie Zhang
+* Likes: books, space
+* Dislikes: reality TV
+* Favourite colour: black (or green if black doesn’t count)
+* Favourite writer: Richard Thaler, Nikesh Shukla, Jean Tirole (…)

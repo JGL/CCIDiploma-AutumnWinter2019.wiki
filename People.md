@@ -18,3 +18,9 @@ Lexy Garcés Beavis
 * Dislikes: Sleeping
 * Favourite color: Green
 * Favourite writer: Steven Pinker, Yuval N Harari
+
+[Nigella] aka Master Baytor aka Nigel Cornford
+* Likes: Dairy-free yogurt + Cows + Greenery
+* Dislikes: Irrationality, People afraid of change
+* Favourite fruit: Bananas, Blueberries, Mangoes
+* Favourite producer: Moodymann, Theo Parrish, Omar S

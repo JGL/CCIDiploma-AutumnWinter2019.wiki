@@ -44,3 +44,9 @@ Beatrice A. Taylor Searle aka Bea aka Bats
 * Favourite colour: blue or red could never make my mind up
 * Favourite writer: Milan Kundera or Vilem Flusser
 * Favourite director: Yorgos Lanthimos
+
+Harriet Bull
+* Likes: Plants, clothes, tea
+* Dislikes: Rain, bananas
+* Favourite colour: Usually green but orange or lilac atm
+* Favourite writer: Don't really have one but currently reading Hello World

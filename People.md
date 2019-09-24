@@ -24,3 +24,10 @@ Lexy Garcés Beavis
 * Dislikes: Irrationality, People afraid of change
 * Favourite fruit: Bananas, Blueberries, Mangoes
 * Favourite producer: Moodymann, Theo Parrish, Omar S
+
+
+Thomas James Anthony Bugg aka Buggy aka Gins
+* Likes: Techno, Truffles
+* Dislikes: A lack of spatial awareness 
+* Favourite color: Blue
+* Favourite writer: Martin Amis

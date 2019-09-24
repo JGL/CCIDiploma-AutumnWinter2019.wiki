@@ -15,6 +15,6 @@ Lexy Garcés Beavis
 
 [Laiqa Mohid] aka lai
 * Likes: Citrus Plants, Cats, and Chilli 
-* Dislikes: Pure fiction, Sleeping
+* Dislikes: Sleeping
 * Favourite color: Green
 * Favourite writer: Steven Pinker, Esther Hicks

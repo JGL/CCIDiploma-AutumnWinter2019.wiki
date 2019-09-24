@@ -81,3 +81,9 @@ Kirsty Proud
 * Dislikes: Mushrooms, slow walkers
 * Favourite colour: Some deep shade of purple
 * Favourite DJ/Producer: Oliver Koletzki / Reinier Zonneveld 
+
+Llorenç Garcia Bas
+* Likes: Synthesizers, Drum machines, Sensors and Electronic music.
+* Dislikes: Slugs and fines.
+* Favourite colour: blue
+* Favourite musicians: Aphex Twin, U-ziq, Boards of Canada, Jeff Mills, Derrick May, Lee Scratch Perry, Toots and the Maytals.

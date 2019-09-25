@@ -93,3 +93,9 @@ Rukiah
 * Dislikes: A lot 
 * Favourite colour: Purple
 * Favourite art film: The Colour of Pomegranates 
+
+Val
+* Likes: films, Victor Papanek, gallivanting, and ecological provoking design
+* Dislikes: bad attitude 
+* Favourite colour: blue, red + black
+* Favourite film: Black Orpheus 

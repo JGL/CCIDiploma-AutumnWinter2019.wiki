@@ -1,3 +1,5 @@
+All the following exercises below should be completed (logged in under your username from last weeks homework) at <https://editor.p5js.org/>.
+
 1. <http://hello.p5js.org/>.
 1. [JavaScript basics from the p5.js wiki](https://github.com/processing/p5.js/wiki/JavaScript-basics).
 1. [p5.js official learning resources (see programming topics further down page)](http://p5js.org/learn/).

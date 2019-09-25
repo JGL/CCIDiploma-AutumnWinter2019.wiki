@@ -87,3 +87,9 @@ Llorenç Garcia Bas
 * Dislikes: Slugs and fines.
 * Favourite colour: blue
 * Favourite musicians: Aphex Twin, U-ziq, Boards of Canada, Jeff Mills, Derrick May, Lee Scratch Perry, Toots and the Maytals.
+
+Rukiah
+* Likes: Charmed, Angel, the old Sabrina, shopping, muzak and mysticism.   
+* Dislikes: A lot 
+* Favourite colour: Purple
+* Favourite art film: The Colour of Pomegranates 

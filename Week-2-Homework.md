@@ -2,7 +2,7 @@ All the following exercises below should be completed (logged in under your user
 
 1. <http://hello.p5js.org/>.
 1. [JavaScript basics from the p5.js wiki](https://github.com/processing/p5.js/wiki/JavaScript-basics).
-1. [p5.js official learning resources (see programming topics further down page)](http://p5js.org/learn/).
+1. [p5.js official learning resources (see programming topics further down page)](http://p5js.org/learn/). [Getting started tutorial](http://p5js.org/get-started/). ["Color"(sic) tutorial](http://p5js.org/learn/color.html). [Coordinate System and Shapes tutorial](http://p5js.org/learn/coordinate-system-and-shapes.html). [Interactivity tutorial](http://p5js.org/learn/interactivity.html).
 1. [p5.js official examples page](http://p5js.org/examples/).
 1. [Learning Processing](http://learningprocessing.com/) by [Daniel Shiffman](https://shiffman.net/). [p5.js examples from the book](https://github.com/shiffman/LearningProcessing-p5.js).
 1. [The Nature of Code](https://natureofcode.com/) by [Daniel Shiffman](https://shiffman.net/). [p5.js examples from the book](https://github.com/nature-of-code/noc-examples-p5.js). [Course repo and syllabus for Nature of Code Spring 2019 at ITP](https://github.com/nature-of-code/noc-syllabus-S19).

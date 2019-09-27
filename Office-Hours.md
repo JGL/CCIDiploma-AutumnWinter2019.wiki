@@ -6,13 +6,9 @@ I am located at Room B503 on the 5th floor of the Camberwell building, with the 
 
 Week 1:
 
-Monday 23rd September 2019: No office hours.
-
 Tuesday 24th September 2019: No office hours.
 
 Week 2:
-
-Monday 30th September 2019: No office hours.
 
 Tuesday 1st October 2019: 
 
@@ -24,8 +20,6 @@ Tuesday 1st October 2019:
 
 Week 3:
 
-Monday 7th October 2019: No office hours.
-
 Tuesday 8th October 2019: 
 
 1. 14:30-15:00 - Bea
@@ -35,8 +29,6 @@ Tuesday 8th October 2019:
 1. 16:30-17:00 - available
 
 Week 4:
-
-Monday 14th October 2019: No office hours.
 
 Tuesday 15th October 2019: 
 
@@ -48,8 +40,6 @@ Tuesday 15th October 2019:
 
 Week 5:
 
-Monday 21st October 2019: No office hours.
-
 Tuesday 22nd October 2019: 
 
 1. 14:30-15:00 - available
@@ -59,8 +49,6 @@ Tuesday 22nd October 2019:
 1. 16:30-17:00 - available
 
 Week 6:
-
-Monday 28th October 2019: No office hours.
 
 Tuesday 29th October 2019: 
 
@@ -72,8 +60,6 @@ Tuesday 29th October 2019:
 
 Week 7:
 
-Monday 4th November 2019 No office hours.
-
 Tuesday 5th November 2019: 
 
 1. 14:30-15:00 - available
@@ -83,8 +69,6 @@ Tuesday 5th November 2019:
 1. 16:30-17:00 - available
 
 Week 8:
-
-Monday 11th November 2019: No office hours.
 
 Tuesday 12th November 2019: 
 
@@ -96,8 +80,6 @@ Tuesday 12th November 2019:
 
 Week 9:
 
-Monday 18th November 2019: No office hours.
-
 Tuesday 19th November 2019: 
 
 1. 14:30-15:00 - available
@@ -107,8 +89,6 @@ Tuesday 19th November 2019:
 1. 16:30-17:00 - available
 
 Week 10:
-
-Monday 25th November 2019: No office hours.
 
 Tuesday 26th November 2019: 
 

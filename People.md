@@ -99,3 +99,9 @@ Val
 * Dislikes: bad attitude 
 * Favourite colour: blue, red + black
 * Favourite film: Black Orpheus 
+
+Jann Choy
+* Likes: Blade Runner, Immersive Cinema, netflix, sleeping, potatoing
+* Dislikes: Seafood
+* Favourite colour: Blue
+* Favourite film: Did I say Blade Runner?

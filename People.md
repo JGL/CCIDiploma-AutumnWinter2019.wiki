@@ -52,10 +52,10 @@ Harriet Bull
 * Favourite writer: Don't really have one but currently reading Hello World
 
 Jessie Zhang
-* Likes: books, space
+* Likes: books, space, mountains
 * Dislikes: reality TV
 * Favourite colour: black (or green if black doesn’t count)
-* Favourite writer: Richard Thaler, Nikesh Shukla, Jean Tirole (…)
+* Favourite writer: Ta-Nehisi Coates, Richard Thaler, John Steinbeck, Jean Tirole (…)
 
 Stacy Griffiths aka Gruff
 * Likes: craft, brutalism & materials, specifically concrete 

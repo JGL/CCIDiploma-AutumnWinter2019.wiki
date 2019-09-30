@@ -7,6 +7,7 @@ Companies:
 * Apple
 * [Rafaël Rozendaal](https://www.newrafael.com/)
 * Weirdcore
+* ART+COM
 
 Museums/Galleries/Shows:
 

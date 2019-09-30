@@ -117,3 +117,4 @@ Alex
 * Dislikes: Capitalism, Discrimination, Bad Accessibility (lots of stairs).
 * Favourite colour: florescent red/ coral. 
 * Favourite film: Assassination Nation. 
+* Favourite Director: Jordan Peele.

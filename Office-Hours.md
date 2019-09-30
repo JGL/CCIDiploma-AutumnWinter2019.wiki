@@ -32,7 +32,7 @@ Week 4:
 
 Tuesday 15th October 2019: 
 
-1. 14:30-15:00 - available
+1. 14:30-15:00 - Vince
 1. 15:00-15:30 - available
 1. 15:30-16:00 - available
 1. 16:00-16:30 - available

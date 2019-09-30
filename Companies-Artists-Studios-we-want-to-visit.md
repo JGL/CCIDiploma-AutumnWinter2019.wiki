@@ -4,3 +4,4 @@
 * Teamlab
 * Apple
 * [Rafaël Rozendaal](https://www.newrafael.com/)
+* Weirdcore

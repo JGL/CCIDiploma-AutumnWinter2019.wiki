@@ -8,6 +8,7 @@ Companies:
 * [Rafaël Rozendaal](https://www.newrafael.com/)
 * Weirdcore
 * ART+COM
+* DIA
 
 Museums/Galleries/Shows:
 

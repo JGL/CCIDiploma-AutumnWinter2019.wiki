@@ -111,3 +111,9 @@ Max
 * Dislikes: People who walk slowly, referees, The Golden State Warriors.
 * Favourite colour: Blue
 * Favourite film: Dead Poet Society
+
+Alex
+* Likes: Winter, Summer rain, The Cinema, Empathy.
+* Dislikes: Capitalism, Discrimination, Bad Accessibility (lots of stairs).
+* Favourite colour: florescent red/ coral. 
+* Favourite film: Assassination Nation. 

@@ -1,1 +1,0 @@
-Here should go all the crowd sourced class notes.

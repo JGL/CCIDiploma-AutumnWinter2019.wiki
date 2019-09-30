@@ -118,3 +118,9 @@ Alex
 * Favourite colour: florescent red/ coral. 
 * Favourite film: Assassination Nation. 
 * Favourite Director: Jordan Peele.
+
+Vince
+* Likes: World of Warcraft, Antique Frames, NBA and Brad Pitt.
+* Dislikes: Cardio and lag
+* Favourite colour: forest green.
+* Favourite film: City of God, Love Rosie.`

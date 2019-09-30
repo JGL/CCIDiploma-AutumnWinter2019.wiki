@@ -105,3 +105,9 @@ Jann Choy
 * Dislikes: Seafood
 * Favourite colour: Blue
 * Favourite film: Did I say Blade Runner?
+
+Max
+* Likes: Basketball, GrAphiC DeSIgN, Italian Food, Beer.
+* Dislikes: People who walk slowly, referees, The Golden State Warriors.
+* Favourite colour: Blue
+* Favourite film: Dead Poet Society

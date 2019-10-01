@@ -128,6 +128,5 @@ Vince
 Khalisha
 * Likes: Bizarre things, world building, exploring rabbit holes, uncertainty...Podcasts!
 * Dislikes: indirectness, Overthinking, uncertainty
-* Favourite films: The Lovely Bones, Anomalisa, Cloud Atlas
 * Favourite music: atm Devin Morrison, Lauren Misch, Laraaji, Death Grips, Gabber Modus Operandi
 * Favourite book: The Power of Now, Sum: Forty Tales from the Afterlives

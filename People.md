@@ -124,3 +124,9 @@ Vince
 * Dislikes: Cardio and lag
 * Favourite colour: forest green.
 * Favourite film: City of God, Love Rosie.`
+
+Khalisha
+* Likes: Bizarre things, world building, exploring rabbit holes, uncertainty
+* Dislikes: Overthinking, uncertainty
+* Favourite films: The Lovely Bones, Anomalisa, Cloud Atlas
+* Favourite music: at the moment Devin Morrison, Lauren Misch, Laraaji, Death Grips

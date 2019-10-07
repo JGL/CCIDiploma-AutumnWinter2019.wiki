@@ -1,4 +1,4 @@
-Companies:
+Companies to visit / do internships at:
 
 * Google Creative Lab
 * UnitedVisualArtists

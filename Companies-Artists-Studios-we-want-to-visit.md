@@ -9,6 +9,8 @@ Companies to visit / do internships at:
 * Weirdcore
 * ART+COM
 * DIA
+* Magic Leap
+* Microsoft
 
 Museums/Galleries/Shows:
 * ASFF Festival  https://www.asff.co.uk

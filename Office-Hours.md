@@ -36,7 +36,7 @@ Tuesday 15th October 2019:
 1. 15:00-15:30 - Nihal
 1. 15:30-16:00 - Khalisha
 1. 16:00-16:30 - Dejana
-1. 16:30-17:00 - Jessie
+1. 16:30-17:00 - Val
 
 Week 5:
 

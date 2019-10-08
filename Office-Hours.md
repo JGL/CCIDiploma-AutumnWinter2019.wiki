@@ -55,7 +55,7 @@ Tuesday 29th October 2019:
 1. 14:30-15:00 - Alex
 1. 15:00-15:30 - Jann
 1. 15:30-16:00 - Bea
-1. 16:00-16:30 - available
+1. 16:00-16:30 - Zhiqin
 1. 16:30-17:00 - available
 
 Week 7:

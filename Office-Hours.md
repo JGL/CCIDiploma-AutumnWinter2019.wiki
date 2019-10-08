@@ -25,7 +25,7 @@ Tuesday 8th October 2019:
 1. 14:30-15:00 - Bea
 1. 15:00-15:30 - Eunah
 1. 15:30-16:00 - Tom
-1. 16:00-16:30 - Val
+1. 16:00-16:30 - Jessie
 1. 16:30-17:00 - Harriet
 
 Week 4:

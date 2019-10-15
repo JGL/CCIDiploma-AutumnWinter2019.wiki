@@ -88,7 +88,7 @@ Tuesday 19th November 2019:
 
 1. 14:30-15:00 - Vince
 1. 15:00-15:30 - Rukiah
-1. 15:30-16:00 - available
+1. 15:30-16:00 - Laiqa
 1. 16:00-16:30 - available
 1. 16:30-17:00 - available
 
@@ -97,7 +97,7 @@ Week 10:
 Tuesday 26th November 2019: 
 
 1. 14:30-15:00 - Vince
-1. 15:00-15:30 - available
+1. 15:00-15:30 - Laiqa
 1. 15:30-16:00 - available
 1. 16:00-16:30 - available
 1. 16:30-17:00 - available

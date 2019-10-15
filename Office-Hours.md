@@ -38,6 +38,7 @@ Tuesday 15th October 2019:
 1. 16:00-16:30 - Dejana
 1. 16:30-17:00 - Val
 1. 17:30 - 18:00 - Tom
+1. 18:00 - 18:30- Kamil
 
 Week 5:
 

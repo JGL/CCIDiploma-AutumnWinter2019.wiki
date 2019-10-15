@@ -39,7 +39,6 @@ Tuesday 15th October 2019:
 1. 16:30-17:00 - Val
 1. 17:00 - 17:30 - Rukiah
 1. 17:30 - 18:00 - Tom
-1. 18.00-18.30 - Jann
 
 Week 5:
 
@@ -48,8 +47,9 @@ Tuesday 22nd October 2019:
 1. 14:30-15:00 - Alex
 1. 15:00-15:30 - Rukiah
 1. 15:30-16:00 - Ella
-1. 16:00-16:30 - Ella
+1. 16:00-16:30 - Ella - ONLY ONE ALLOWED, SOMEONE ELSE CAN HAVE THIS LOVE JOEL
 1. 16:30-17:00 - Max
+1. 17.00-18.00 - Jann
 
 Week 6:
 

@@ -37,6 +37,7 @@ Tuesday 15th October 2019:
 1. 15:30-16:00 - Khalisha
 1. 16:00-16:30 - Dejana
 1. 16:30-17:00 - Val
+1. 17:00 - 17:30 - Rukiah
 1. 17:30 - 18:00 - Tom
 1. 18.00-18.30 - Jann
 
@@ -59,6 +60,7 @@ Tuesday 29th October 2019:
 1. 15:30-16:00 - Bea
 1. 16:00-16:30 - Zhiqin
 1. 16:30-17:00 - Tom
+
 
 Week 7:
 

@@ -80,7 +80,7 @@ Tuesday 12th November 2019:
 1. 15:00-15:30 - Stacy 
 1. 15:30-16:00 - Harriet
 1. 16:00-16:30 - Eunah
-1. 16:30-17:00 - available
+1. 16:30-17:00 - Kamil
 
 Week 9:
 

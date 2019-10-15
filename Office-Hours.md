@@ -70,7 +70,7 @@ Tuesday 5th November 2019:
 1. 15:00-15:30 - cat
 1. 15:30-16:00 - Vince
 1. 16:00-16:30 - Khalisha
-1. 16:30-17:00 - available
+1. 16:30-17:00 - Kamil
 
 Week 8:
 

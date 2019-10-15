@@ -69,7 +69,7 @@ Tuesday 5th November 2019:
 1. 14:30-15:00 - Bea
 1. 15:00-15:30 - cat
 1. 15:30-16:00 - Vince
-1. 16:00-16:30 - available
+1. 16:00-16:30 - Khalisha
 1. 16:30-17:00 - available
 
 Week 8:

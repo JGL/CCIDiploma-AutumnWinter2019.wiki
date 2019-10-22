@@ -110,7 +110,7 @@ Tuesday 26th November 2019:
 1. 16:00-16:30 - Dejana
 1. 16:30-17:00 - FREE
 1. 17.00-17.30 - FREE
-1. 17.30-18.00 - FREE
+1. 17.30-18.00 - Rukiah
 
 Week 11:
 

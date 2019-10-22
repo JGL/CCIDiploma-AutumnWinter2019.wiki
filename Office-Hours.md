@@ -73,7 +73,7 @@ Tuesday 5th November 2019:
 1. 15:30-16:00 - Vince
 1. 16:00-16:30 - Khalisha
 1. 16:30-17:00 - Kamil
-1. 17.00-17.30 - FREE
+1. 17.00-17.30 - Mia 
 1. 17.30-18.00 - FREE
 
 Week 8:

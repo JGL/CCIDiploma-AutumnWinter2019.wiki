@@ -61,27 +61,32 @@ Tuesday 29th October 2019:
 1. 15:30-16:00 - Bea
 1. 16:00-16:30 - Zhiqin
 1. 16:30-17:00 - Tom
-
+1. 17.00-17.30 - FREE
+1. 17.30-18.00 - FREE
 
 Week 7:
 
 Tuesday 5th November 2019: 
 
 1. 14:30-15:00 - Bea
-1. 15:00-15:30 - cat
+1. 15:00-15:30 - Cat
 1. 15:30-16:00 - Vince
 1. 16:00-16:30 - Khalisha
 1. 16:30-17:00 - Kamil
+1. 17.00-17.30 - FREE
+1. 17.30-18.00 - FREE
 
 Week 8:
 
 Tuesday 12th November 2019: 
 
-1. 14:30-15:00 - dejana
+1. 14:30-15:00 - Dejana
 1. 15:00-15:30 - Stacy 
 1. 15:30-16:00 - Harriet
 1. 16:00-16:30 - Eunah
 1. 16:30-17:00 - Kamil
+1. 17.00-17.30 - FREE
+1. 17.30-18.00 - FREE
 
 Week 9:
 
@@ -92,6 +97,8 @@ Tuesday 19th November 2019:
 1. 15:30-16:00 - Laiqa
 1. 16:00-16:30 - Max
 1. 16:30-17:00 - Tom
+1. 17.00-17.30 - FREE
+1. 17.30-18.00 - FREE
 
 Week 10:
 
@@ -100,8 +107,10 @@ Tuesday 26th November 2019:
 1. 14:30-15:00 - Vince
 1. 15:00-15:30 - Laiqa
 1. 15:30-16:00 - Max
-1. 16:00-16:30 - dejana
-1. 16:30-17:00 - available
+1. 16:00-16:30 - Dejana
+1. 16:30-17:00 - FREE
+1. 17.00-17.30 - FREE
+1. 17.30-18.00 - FREE
 
 Week 11:
 

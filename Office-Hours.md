@@ -75,7 +75,7 @@ Tuesday 5th November 2019:
 1. 16:00-16:30 - Khalisha
 1. 16:30-17:00 - Kamil
 1. 17.00-17.30 - Mia 
-1. 17.30-18.00 - Stacy 
+1. 17.30-18.00 - FREE 
 
 Week 8:
 
@@ -109,7 +109,7 @@ Tuesday 26th November 2019:
 1. 15:00-15:30 - Laiqa
 1. 15:30-16:00 - Max
 1. 16:00-16:30 - Dejana
-1. 16:30-17:00 - FREE
+1. 16:30-17:00 - Stacy
 1. 17.00-17.30 - FREE
 1. 17.30-18.00 - Rukiah
 

@@ -86,8 +86,8 @@ Tuesday 12th November 2019:
 1. 15:30-16:00 - Harriet
 1. 16:00-16:30 - Eunah
 1. 16:30-17:00 - Kamil
-1. 17.00-17.30 - FREE
-1. 17.30-18.00 - FREE
+1. 17.00-17.30 - Laiqa
+1. 17.30-18.00 - Free
 
 Week 9:
 

@@ -86,7 +86,7 @@ Tuesday 12th November 2019:
 1. 16:00-16:30 - Eunah
 1. 16:30-17:00 - Kamil
 1. 17.00-17.30 - Laiqa
-1. 17.30-18.00 - Free
+1. 17.30-18.00 - Jann
 
 Week 9:
 

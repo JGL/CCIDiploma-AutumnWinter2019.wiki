@@ -86,7 +86,7 @@ Tuesday 12th November 2019:
 1. 16:00-16:30 - Jann
 1. 16:30-17:00 - Llorenc
 1. 17.00-17.30 - Max
-1. 17.30-18.00 - Nihal!!!
+1. 17.30-18.00 - Nihal
 
 Week 9:
 

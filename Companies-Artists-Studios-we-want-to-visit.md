@@ -11,6 +11,7 @@ Companies to visit / do internships at:
 * DIA
 * Magic Leap
 * Microsoft
+* Yuri Suzuki (Pentagram)
 
 Museums/Galleries/Shows:
 * ASFF Festival  https://www.asff.co.uk

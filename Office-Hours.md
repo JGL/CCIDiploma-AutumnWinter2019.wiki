@@ -98,7 +98,7 @@ Tuesday 19th November 2019:
 1. 16:00-16:30 - Max
 1. 16:30-17:00 - Tom
 1. 17.00-17.30 - Morgan
-1. 17.30-18.00 - Joel looking at sound bugs...
+1. 17.30-18.00 - Harriet
 
 Week 10:
 

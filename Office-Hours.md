@@ -97,7 +97,7 @@ Tuesday 19th November 2019:
 1. 15:30-16:00 - Laiqa
 1. 16:00-16:30 - Max
 1. 16:30-17:00 - Tom
-1. 17.00-17.30 - Kamil
+1. 17.00-17.30 - Morgan
 1. 17.30-18.00 - Harriet
 
 Week 10:

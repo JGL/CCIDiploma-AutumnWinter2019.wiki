@@ -105,7 +105,7 @@ Week 10:
 Tuesday 26th November 2019: 
 
 1. 13:30-14.00 - Kamil
-1. 14:00-14.30 - Llorenc
+1. 14:00-14.30 - Eunah
 1. 14:30-15:00 - Vince
 1. 15:00-15:30 - Laiqa
 1. 15:30-16:00 - Max

@@ -12,6 +12,7 @@ Companies to visit / do internships at:
 * Magic Leap
 * Microsoft
 * Yuri Suzuki (Pentagram)
+*OpenAi
 
 Museums/Galleries/Shows:
 * ASFF Festival  https://www.asff.co.uk
